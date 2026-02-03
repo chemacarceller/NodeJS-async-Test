@@ -6,7 +6,7 @@ A common mistake is thinking that with an async function, the code executes asyn
 
 The example illustrates creating a delay both synchronously and asynchronously.
 
-=======================================================================================================
+=====================================================================================
 
 Ejemplo que ilustra como funcionan las promesas y las funciones async
 
